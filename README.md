@@ -259,9 +259,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Vivek Vignesh**  
-- GitHub: [@vivekvignesh](https://github.com/vivekvignesh)
-- Email: vivek.vignesh@example.com
-- LinkedIn: [Vivek Vignesh](https://linkedin.com/in/vivekvignesh)
+- GitHub: [@vivekvignesh](https://github.com/vivek07v)
+- Email: baggamvivekvignesh@gmail.com
+- LinkedIn: [Vivek Vignesh](https://linkedin.com/in/vivek-vignesh)
 
 ## 🙏 Acknowledgments
 
