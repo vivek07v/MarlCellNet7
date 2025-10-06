@@ -1,0 +1,74 @@
+# MARLCellNet: Multi-Agent Reinforcement Learning Dependencies
+# =============================================================
+
+# Core Python packages
+numpy==1.23.1
+scipy>=1.9.0
+numba>=0.56.0
+
+# Reinforcement Learning Framework
+ray[default,air,tune,rllib,serve]==2.4.0
+
+# Multi-Agent Environment
+pettingzoo>=1.24.0
+supersuit>=3.7.0
+
+# Deep Learning Framework
+torch==2.0.0
+torch-tb-profiler==0.4.1
+torchaudio==2.0.1
+torchvision==0.15.1
+
+# Environment and Simulation
+gymnasium>=0.28.0
+
+# Data Analysis and Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+pandas>=1.5.0
+plotly>=5.15.0
+
+# Jupyter and Development
+jupyter>=1.0.0
+jupyterlab>=3.5.0
+ipykernel>=6.20.0
+notebook>=6.5.0
+
+# Logging and Monitoring
+tensorboard>=2.12.0
+tensorflow-probability==0.24.0
+
+# Configuration and Validation
+pydantic==1.10.18
+
+# Testing and Quality Assurance
+pytest>=7.2.0
+pytest-cov>=4.0.0
+black>=22.12.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Documentation
+sphinx>=5.3.0
+sphinx-rtd-theme>=1.2.0
+
+# Utilities
+tqdm>=4.64.0
+click>=8.1.0
+pyyaml>=6.0
+requests>=2.28.0
+
+# Optional: GPU support (uncomment if using GPU)
+# torch-audio==2.0.1+cu118
+# torch-vision==0.15.1+cu118
+# torch==2.0.0+cu118
+
+# Optional: Additional visualization tools
+# plotly-dash>=2.10.0
+# streamlit>=1.20.0
+
+# Development dependencies (install with: pip install -r requirements.txt[dev])
+# [dev]
+# pre-commit>=3.0.0
+# isort>=5.12.0
+# bandit>=1.7.0
